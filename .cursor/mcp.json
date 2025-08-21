@@ -1,0 +1,11 @@
+{
+    "mcpServers": {
+      "cairo-coder": {
+        "command": "npx",
+        "args": ["-y", "@kasarlabs/cairo-coder-mcp"],
+        "env": {
+          "CAIRO_CODER_API_KEY": "2c5fa8e66bb6659e2c9b6254d8ee07ff8f0ec34696a5f2fd57eb55134d4b4c6d"
+        }
+      }
+    }
+  }
